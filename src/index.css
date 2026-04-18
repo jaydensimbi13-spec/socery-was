@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 4px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background: #3f3f46;
+    border-radius: 10px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: #a855f7;
+  }
+
+  .canvas-container {
+    position: relative;
+    width: 100%;
+    max-width: 1600px;
+    aspect-ratio: 1600 / 600;
+    margin: 0 auto;
+  }
+
+  .canvas-container canvas {
+    width: 100% !important;
+    height: 100% !important;
+    display: block;
+  }
+}
